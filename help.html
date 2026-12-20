@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NYC Stray Guide | Next steps</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header id="top">
+    <a class="logo" href="index.html">
+      <img src="images/paw.svg" width="38" height="38" alt=""> NYC Stray Guide
+    </a>
+    <div class="step" id="step">Step 3 of 3 <progress max="3" value="3" aria-label="Progress"></progress></div>
+  </header>
+
+  <main>
+    <img id="location" class="picture" src="images/location.jpg" srcset="images/location@2x.jpg 2x"
+         width="381" height="254" alt="A person checking a map well away from a cat and dog">
+
+    <section id="report">
+      <h1 id="title" tabindex="-1">Stay away.</h1>
+      <form id="details">
+        <p id="warning">Do not approach or try to catch the animal. If someone is in immediate danger, call emergency services now.</p>
+        <fieldset id="description" hidden disabled>
+          <legend>Possible lost pet</legend>
+          <p>Keep your distance. Record what you can see safely so the owner knows where to look.</p>
+          <label for="color">Color</label>
+          <input id="color" type="text">
+
+          <label for="size">Size</label>
+          <select id="size">
+            <option value="" aria-label="Leave blank">&nbsp;</option>
+            <option>Small</option>
+            <option>Medium</option>
+            <option>Large</option>
+            <option>Not sure</option>
+          </select>
+
+          <label for="marks">Distinctive markings</label>
+          <input id="marks" type="text">
+        </fieldset>
+
+        <h2>Where did you see the animal?</h2>
+        <label for="borough">NYC borough</label>
+        <select id="borough">
+          <option value="" aria-label="Leave blank">&nbsp;</option>
+          <option>Manhattan</option>
+          <option>Brooklyn</option>
+          <option>Queens</option>
+          <option>The Bronx</option>
+          <option>Staten Island</option>
+        </select>
+
+        <label for="place">Street number and name or exact intersection</label>
+        <input id="place" type="text">
+
+        <label for="spot">Exact spot</label>
+        <input id="spot" type="text">
+        <button type="submit">Next →</button>
+      </form>
+
+      <div id="notes" hidden>
+        <p id="summary"></p>
+        <p>If the animal is threatening someone right now, call <strong><a href="tel:911">911</a></strong> immediately.</p>
+        <h2>NYC animal assistance</h2>
+        <p class="phone"><a href="tel:311">311</a> or <a href="tel:+12126399675">212-639-9675</a></p>
+        <p>Call from a safe place. Tell the operator where you saw the animal and what it was doing.</p>
+        <p id="saved" class="hint" hidden></p>
+        <button id="edit" type="button">Edit notes</button>
+      </div>
+      <a class="back" id="back" href="check.html">Back</a>
+    </section>
+
+    <section id="cases" hidden>
+      <h1>Find your pet</h1>
+      <div id="case-list"></div>
+      <a class="back" href="index.html">Back to home</a>
+    </section>
+  </main>
+
+  <footer>
+    <a href="https://www.cdc.gov/healthy-pets/emergency-preparedness/">CDC safety guidance</a>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NYC Stray Guide | Cat or dog?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="top">
+    <a class="logo" href="index.html">
+      <img src="images/paw.svg" width="38" height="38" alt=""> NYC Stray Guide
+    </a>
+    <div class="step">Step 1 of 3 <progress max="3" value="1" aria-label="Progress"></progress></div>
+  </header>
+
+  <main class="home">
+    <figure>
+      <video width="1280" height="862" src="safety.mp4" controls muted autoplay playsinline
+             aria-label="A cat hisses and a dog barks behind a fence" aria-describedby="warning">
+        <a href="safety.mp4">Watch the safety video</a>
+      </video>
+      <figcaption>
+        <a href="https://commons.wikimedia.org/wiki/File:Black_and_white_cat_growl_and_hiss_2.webm">Cat footage</a> by Abujoy and
+        <a href="https://commons.wikimedia.org/wiki/File:Pahrump,_Nevada_-_Dog_behind_fence_says_Bark_Bark_Bark_Bark.webm">dog footage</a> by Alexis Jazz,
+        <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Edited and captioned for Stray Guide.
+      </figcaption>
+    </figure>
+
+    <section>
+      <h1>Report or find a stray pet.</h1>
+      <p id="warning">Keep distance. Even if a stray cat or dog looks weak or injured, it can still bite or scratch. Stay back. Do not touch the animal or reach through a fence. If the animal is threatening someone right now, call emergency services immediately.</p>
+
+      <h2>What did you see?</h2>
+      <nav aria-label="Report or find a pet">
+        <a href="check.html?animal=cat">
+          <img src="images/cat.jpg" srcset="images/cat@2x.jpg 2x" width="381" height="254" alt="Orange tabby">
+          Cat <span aria-hidden="true"></span>
+        </a>
+        <a href="check.html?animal=dog">
+          <img src="images/dog.jpg" srcset="images/dog@2x.jpg 2x" width="381" height="254" alt="Black and white">
+          Dog <span aria-hidden="true"></span>
+        </a>
+        <a id="find-link" href="help.html?view=find">
+          <img src="images/paw.svg" width="54" height="54" alt="">
+          Find your pet <span aria-hidden="true"></span>
+        </a>
+      </nav>
+    </section>
+  </main>
+
+  <footer>
+    <a href="https://www.cdc.gov/healthy-pets/emergency-preparedness/">CDC safety guidance</a>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</body>
+</html>

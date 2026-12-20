@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NYC Stray Guide | Observe from a distance</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header id="top">
+    <a class="logo" href="index.html">
+      <img src="images/paw.svg" width="38" height="38" alt=""> NYC Stray Guide
+    </a>
+    <div class="step">Step 2 of 3 <progress max="3" value="2" aria-label="Progress"></progress></div>
+  </header>
+
+  <main>
+    <img class="picture" id="animal-photo" src="images/cat.jpg" srcset="images/cat@2x.jpg 2x"
+         width="381" height="254" alt="An orange cat hissing with a tag on its collar">
+
+    <section>
+      <h1>What can you see?</h1>
+      <p>Stay back. Never move closer to read a tag. Watch for hissing, growling or snapping. You can skip either question.</p>
+
+      <form id="check" action="help.html" method="get">
+        <input type="hidden" id="animal" name="animal" value="cat">
+        <fieldset>
+          <legend>Can you see a collar or ID tag?</legend>
+          <label><input type="radio" name="collar" value="yes"> Yes</label>
+          <label><input type="radio" name="collar" value="no"> No</label>
+          <label><input type="radio" name="collar" value="unsure"> Not sure</label>
+        </fieldset>
+
+        <fieldset>
+          <legend id="behavior">Is the cat acting aggressively?</legend>
+          <label><input type="radio" name="aggression" value="yes"> Yes</label>
+          <label><input type="radio" name="aggression" value="no"> No</label>
+          <label><input type="radio" name="aggression" value="unsure"> Not sure</label>
+        </fieldset>
+
+        <button type="submit">Continue</button>
+      </form>
+      <a class="back" href="index.html">Back</a>
+    </section>
+  </main>
+
+  <footer>
+    <a href="https://www.cdc.gov/healthy-pets/emergency-preparedness/">CDC safety guidance</a>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</body>
+</html>
